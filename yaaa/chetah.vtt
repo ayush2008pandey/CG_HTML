@@ -1,0 +1,17 @@
+WEBVTT - Optional file description or header info
+
+NOTE
+This is a comment block. It will not be shown on the video.
+
+1
+00:00:01.000 --> 00:00:04.500
+Welcome to our tutorial video.
+
+2
+00:00:05.000 --> 00:00:08.200
+Today, we will learn how to generate 
+and use a WebVTT file.
+
+3
+00:00:09.000 --> 00:00:12.500
+Let's get started right away!
